@@ -1,0 +1,32 @@
+export const mockRequests = [
+  {
+    id: 1,
+    name: "Metformin 500mg",
+    category: "Tablet",
+    quantity: "2 strips",
+    location: "Delhi",
+    urgency: "High",
+    status: "Pending",
+    requester: "Riya Singh",
+  },
+  {
+    id: 2,
+    name: "Insulin Glargine",
+    category: "Injection",
+    quantity: "1 vial",
+    location: "Mumbai",
+    urgency: "Critical",
+    status: "Accepted",
+    requester: "Karan Shah",
+  },
+  {
+    id: 3,
+    name: "Cough Syrup",
+    category: "Syrup",
+    quantity: "1 bottle",
+    location: "Bengaluru",
+    urgency: "Medium",
+    status: "Pending",
+    requester: "Ananya Rao",
+  },
+];
